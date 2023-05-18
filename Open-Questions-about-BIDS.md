@@ -1,0 +1,1 @@
+ℹ️ Capture questions about the BIDS Standard (external to this project) here
